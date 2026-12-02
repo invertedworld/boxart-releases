@@ -131,6 +131,11 @@ kbd {
   cursor: pointer;
   white-space: nowrap;
 }
+a.btn {
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+}
 .btn:hover:not(:disabled) {
   border-color: #b6bcc4;
   background: var(--panel-2);

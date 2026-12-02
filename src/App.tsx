@@ -195,6 +195,10 @@ function TopBar() {
         <IconButton icon={Icons.redo} title="Redo (Shift+Cmd+Z)" onClick={redo} disabled={!canRedo} />
       </div>
       <div className="spacer" />
+      {/* The user guide is a static page in public/help/, served beside the app. */}
+      <a className="btn" href="help/index.html" target="_blank" rel="noopener">
+        {Icons.help} Help
+      </a>
       <button className="btn primary" onClick={() => setUi({ renderOpen: true })}>
         {Icons.render} Render
       </button>

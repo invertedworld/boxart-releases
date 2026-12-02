@@ -42,6 +42,7 @@ export const Icons = {
   dimensions: S(<><path d="M2 12.5h12M2 11v3M14 11v3M3.5 3.5h9v6h-9z" /></>),
   label: S(<><path d="M2.5 3.5h7l4 4.5-4 4.5h-7z" /><circle cx="5.5" cy="8" r="1" /></>),
   camera: S(<><path d="M2 5h2.5l1.2-1.5h4.6L11.5 5H14v8H2z" /><circle cx="8" cy="9" r="2.4" /></>),
+  help: S(<><circle cx="8" cy="8" r="6.2" /><path d="M6.2 6.3a1.9 1.9 0 0 1 3.7.5c0 1.3-1.9 1.6-1.9 2.8" /><circle cx="8" cy="11.6" r=".4" fill="currentColor" /></>),
   render: S(<><circle cx="8" cy="8" r="5.5" /><path d="M8 2.5a5.5 5.5 0 0 0 0 11" fill="currentColor" fillOpacity=".3" /></>),
   plus: S(<path d="M8 3v10M3 8h10" />),
   play: S(<path d="M5 3.5v9l7-4.5z" fill="currentColor" />),

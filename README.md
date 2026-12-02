@@ -2,6 +2,8 @@
 
 A browser tool for designing carton artwork on a flat six-face net and producing photorealistic renders of the folded box. Everything runs locally on the GPU; no machine-learning models are used at any stage, including denoising.
 
+**Box Art Studio runs in the browser at [invertedworld.github.io/boxart-releases](https://invertedworld.github.io/boxart-releases/).** It needs no installation, and projects are kept in the browser.
+
 ## Running
 
 ```sh
@@ -9,6 +11,8 @@ npm install
 npm run dev      # http://localhost:5173
 npm run build    # static build in dist/
 ```
+
+The hosted version is published on GitHub Pages by `.github/workflows/pages.yml` whenever `main` changes in the public repository, `invertedworld/boxart-releases`.
 
 Path tracing requires WebGPU (current Chrome, Edge or Safari). Without WebGPU, the real-time view still works, but final rendering is unavailable.
 

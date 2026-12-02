@@ -1,9 +1,0 @@
-{
-  "$schema": "node_modules/wrangler/config-schema.json",
-  // Static site only: Cloudflare serves the Vite build from dist/ with no Worker script.
-  "name": "boxart",
-  "compatibility_date": "2026-10-11",
-  "assets": {
-    "directory": "./dist"
-  }
-}
